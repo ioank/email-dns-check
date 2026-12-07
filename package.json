@@ -1,0 +1,13 @@
+{
+  "name": "email-dns-check",
+  "version": "0.1.0",
+  "description": "Check a domain's MX, SPF, DKIM and DMARC records from the command line.",
+  "type": "module",
+  "bin": { "email-dns-check": "src/cli.js" },
+  "main": "src/check.js",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "author": "IOANK LTD (https://ioank.com)",
+  "repository": "github:ioank/email-dns-check"
+}
